@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rayen Wertatani | Portfolio</title>
+  <meta name="description" content="Portfolio de Rayen Wertatani, étudiante en licence informatique de gestion, spécialité électronique business, à la FSEGN.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar is-fixed-top site-nav" aria-label="Navigation principale">
+    <div class="navbar-brand">
+      <a class="navbar-item site-nav__brand" href="index.html">Rayen W.</a>
+      <a role="button" class="navbar-burger" aria-label="Ouvrir le menu" aria-expanded="false" data-target="mainMenu">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </a>
+    </div>
+    <div id="mainMenu" class="navbar-menu">
+      <div class="navbar-end">
+        <a class="navbar-item" href="#about">À propos</a>
+        <a class="navbar-item" href="#parcours">Parcours</a>
+        <a class="navbar-item" href="#skills">Compétences</a>
+        <a class="navbar-item" href="#projects">Projets</a>
+        <a class="navbar-item" href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero hero-board is-medium">
+    <svg class="hero-board__traces" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="#f2b01e" stroke-width="2">
+        <path d="M0 80 H180 L230 130 H420 L470 80 H800"/>
+        <path d="M0 220 H120 L170 270 H380 L430 320 H800"/>
+        <path d="M300 0 V60 L340 100 V400"/>
+      </g>
+      <g fill="#f2b01e">
+        <circle cx="180" cy="80" r="6"/><circle cx="470" cy="80" r="6"/>
+        <circle cx="170" cy="270" r="6"/><circle cx="340" cy="100" r="6"/>
+      </g>
+    </svg>
+    <div class="hero-body">
+      <div class="container">
+        <div class="columns is-vcentered">
+          <div class="column is-7">
+            <h1 class="title hero-board__title">Rayen Wertatani</h1>
+            <p class="hero-board__role mb-5">Étudiante en licence informatique de gestion, spécialité électronique business, à la FSEGN de Nabeul.</p>
+            <div class="buttons">
+              <a class="button btn-led" href="#contact">Me contacter</a>
+              <a class="button btn-outline-light" href="#projects">Voir mes projets</a>
+            </div>
+          </div>
+          <div class="column is-5">
+            <!-- Pour une vraie photo : remplacer "R" par <img src="images/photo.jpg" alt="Portrait de Rayen Wertatani"> -->
+            <div class="hero-board__avatar" role="img" aria-label="Initiale de Rayen Wertatani">R</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- À propos -->
+    <section id="about" class="block-section">
+      <div class="container">
+        <h2 class="block-section__title">À propos</h2>
+        <div class="columns">
+          <div class="column is-8">
+            <p class="mb-4">Je m'appelle Rayen Wertatani. J'étudie à la Faculté des Sciences Économiques et de Gestion de Nabeul, en licence informatique de gestion, avec une spécialité qui mêle électronique et business.</p>
+            <p>Je viens d'un bac économie et gestion, ce qui me donne une bonne base pour comprendre les besoins d'une entreprise avant de choisir la solution technique. Je cherche un stage pour mettre en pratique ce double profil.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parcours -->
+    <section id="parcours" class="block-section block-section--alt">
+      <div class="container">
+        <h2 class="block-section__title">Parcours</h2>
+        <div class="columns">
+          <div class="column is-6">
+            <h3 class="title is-5">Formation</h3>
+            <div class="timeline">
+              <div class="timeline__item">
+                <p class="timeline__date">2024 - aujourd'hui</p>
+                <p class="timeline__title">Licence en informatique de gestion</p>
+                <p>Spécialité électronique business. Faculté des Sciences Économiques et de Gestion de Nabeul (FSEGN).</p>
+              </div>
+              <div class="timeline__item">
+                <p class="timeline__date">2024</p>
+                <p class="timeline__title">Baccalauréat économie et gestion</p>
+                <p>Bases en économie, comptabilité et gestion d'entreprise.</p>
+              </div>
+            </div>
+          </div>
+          <div class="column is-6">
+            <h3 class="title is-5">Projets académiques</h3>
+            <div class="timeline">
+              <div class="timeline__item">
+                <p class="timeline__date">2026</p>
+                <p class="timeline__title">Mini-projet Intégration Web</p>
+                <p>Création de ce portfolio et d'un site web avec le framework Bulma, hébergés sur GitHub Pages.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compétences -->
+    <section id="skills" class="block-section">
+      <div class="container">
+        <h2 class="block-section__title">Compétences</h2>
+        <div class="columns is-multiline">
+          <div class="column is-4">
+            <div class="skill-card">
+              <h3 class="skill-card__title">Informatique de gestion</h3>
+              <div class="skill-card__row">
+                <div class="skill-card__label"><span>Word, Excel, PowerPoint</span><span>Bon</span></div>
+                <progress class="progress" value="75" max="100">75%</progress>
+              </div>
+              <div class="skill-card__row">
+                <div class="skill-card__label"><span>Bases de données</span><span>Notions</span></div>
+                <progress class="progress" value="50" max="100">50%</progress>
+              </div>
+              <div class="skill-card__row">
+                <div class="skill-card__label"><span>HTML et CSS (Bulma)</span><span>Débutant</span></div>
+                <progress class="progress" value="35" max="100">35%</progress>
+              </div>
+            </div>
+          </div>
+          <div class="column is-4">
+            <div class="skill-card">
+              <h3 class="skill-card__title">Économie et gestion</h3>
+              <div class="skill-card__row">
+                <div class="skill-card__label"><span>Comptabilité de base</span><span>Bon</span></div>
+                <progress class="progress" value="65" max="100">65%</progress>
+              </div>
+              <div class="skill-card__row">
+                <div class="skill-card__label"><span>Gestion de projet</span><span>Notions</span></div>
+                <progress class="progress" value="50" max="100">50%</progress>
+              </div>
+              <div class="skill-card__row">
+                <div class="skill-card__label"><span>Marketing digital</span><span>Notions</span></div>
+                <progress class="progress" value="40" max="100">40%</progress>
+              </div>
+            </div>
+          </div>
+          <div class="column is-4">
+            <div class="skill-card">
+              <h3 class="skill-card__title">Électronique et savoir-être</h3>
+              <div class="skill-card__row">
+                <div class="skill-card__label"><span>Électronique de base</span><span>Notions</span></div>
+                <progress class="progress" value="40" max="100">40%</progress>
+              </div>
+              <div class="tags mt-4">
+                <span class="tag is-light">Travail en équipe</span>
+                <span class="tag is-light">Communication</span>
+                <span class="tag is-light">Esprit d'analyse</span>
+                <span class="tag is-light">Autonomie</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projets -->
+    <section id="projects" class="block-section block-section--alt">
+      <div class="container">
+        <h2 class="block-section__title">Projets</h2>
+        <div class="columns">
+          <div class="column is-4">
+            <div class="card project-card">
+              <div class="card-content">
+                <span class="tag project-card__tag mb-3">Bulma</span>
+                <h3 class="title is-5">Site de menu de restaurant</h3>
+                <p class="mb-4">Menu en grille de cartes, avec fenêtre de détails pour chaque plat et navigation entre les sections.</p>
+                <a class="button is-link is-small" href="menu.html">Voir le projet</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="block-section">
+      <div class="container">
+        <h2 class="block-section__title">Contact</h2>
+        <p class="mb-4">Une question ou une opportunité de stage ? Écris-moi.</p>
+        <ul class="contact-list">
+          <li>Email : <a href="mailto:rayyenwertanyy@gmail.com">rayyenwertanyy@gmail.com</a></li>
+          <li>GitHub : <a href="https://github.com/TON-PSEUDO">github.com/TON-PSEUDO</a></li> <!-- À remplacer par ton vrai pseudo GitHub -->
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Rayen Wertatani. Mini-projet Intégration Web, FSEGN.</p>
+  </footer>
+
+  <script>
+    // Menu burger (mobile)
+    document.querySelectorAll('.navbar-burger').forEach(function (burger) {
+      burger.addEventListener('click', function () {
+        var menu = document.getElementById(burger.dataset.target);
+        var open = burger.classList.toggle('is-active');
+        menu.classList.toggle('is-active', open);
+        burger.setAttribute('aria-expanded', open);
+      });
+    });
+  </script>
+</body>
+</html>

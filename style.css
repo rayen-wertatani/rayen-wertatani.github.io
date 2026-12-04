@@ -1,0 +1,137 @@
+/* ==========================================================
+   Portfolio - Rayen Wertatani
+   Complète Bulma (chargé avant ce fichier)
+   ========================================================== */
+
+/* 1. Variables */
+:root {
+  --ink: #10231f;
+  --board: #0f5c4d;
+  --board-dark: #0a3f35;
+  --led: #f2b01e;
+  --avatar-pink: #d6336c;
+  --paper: #f4f7f5;
+  --line: #d3ddd8;
+  --font-title: "Bricolage Grotesque", "Segoe UI", sans-serif;
+  --font-text: "Figtree", "Segoe UI", sans-serif;
+}
+
+/* 2. Base */
+html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
+body {
+  font-family: var(--font-text);
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.65;
+}
+h1, h2, h3, .title, .subtitle { font-family: var(--font-title); color: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--led); outline-offset: 2px; }
+
+/* 3. Navbar */
+.site-nav { background: var(--board-dark); }
+.site-nav .navbar-item,
+.site-nav .navbar-link { color: #fff; }
+.site-nav .navbar-item:hover,
+.site-nav .navbar-item:focus { background: var(--board); color: #fff; }
+.site-nav__brand { font-family: var(--font-title); font-weight: 800; letter-spacing: .02em; }
+.site-nav .navbar-burger { color: #fff; }
+.site-nav .navbar-menu { background: var(--board-dark); }
+
+/* 4. Hero */
+.hero-board {
+  background: var(--board);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+.hero-board__traces {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: .35;
+  pointer-events: none;
+}
+.hero-board__title { font-size: clamp(2.4rem, 7vw, 4.5rem); font-weight: 800; line-height: 1.05; color: #fff; }
+.hero-board__role { font-size: 1.25rem; max-width: 34rem; color: #dff0ea; }
+.hero-board__avatar {
+  width: 13rem;
+  height: 13rem;
+  border-radius: 50%;
+  border: 6px solid var(--led);
+  background: var(--avatar-pink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-title);
+  font-size: 5rem;
+  font-weight: 800;
+  color: #fff;
+  overflow: hidden;
+  margin: 0 auto;
+}
+.hero-board__avatar img { width: 100%; height: 100%; object-fit: cover; }
+.btn-led { background: var(--led); border-color: var(--led); color: var(--ink); font-weight: 700; }
+.btn-led:hover { background: #ffc43d; color: var(--ink); }
+.btn-outline-light { background: transparent; border-color: #fff; color: #fff; }
+.btn-outline-light:hover { background: #fff; color: var(--board-dark); }
+
+/* 5. Sections */
+.block-section { padding: 4rem 1.5rem; }
+.block-section--alt { background: #fff; border-block: 1px solid var(--line); }
+.block-section__title { font-size: 2rem; font-weight: 800; margin-bottom: 1.5rem; }
+.block-section__title::after {
+  content: "";
+  display: block;
+  width: 3.5rem;
+  height: 5px;
+  margin-top: .5rem;
+  background: var(--led);
+  border-radius: 3px;
+}
+
+/* 6. Timeline (parcours) */
+.timeline { border-left: 3px solid var(--board); padding-left: 1.5rem; }
+.timeline__item { position: relative; margin-bottom: 2rem; }
+.timeline__item::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.5rem - 9px);
+  top: .45rem;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--led);
+  border: 3px solid var(--board);
+}
+.timeline__date { font-weight: 700; color: var(--board); }
+.timeline__title { font-size: 1.15rem; font-weight: 700; }
+
+/* 7. Skills */
+.skill-card { border: 1px solid var(--line); border-radius: 10px; background: var(--paper); padding: 1.5rem; height: 100%; }
+.skill-card__title { font-size: 1.2rem; font-weight: 700; margin-bottom: 1rem; }
+.skill-card__row { margin-bottom: .9rem; }
+.skill-card__label { display: flex; justify-content: space-between; font-size: .95rem; margin-bottom: .25rem; }
+.skill-card .progress { height: .6rem; }
+.skill-card .progress::-webkit-progress-value { background: var(--board); }
+.skill-card .progress::-moz-progress-bar { background: var(--board); }
+
+/* 8. Projets */
+.project-card { border: 1px solid var(--line); border-radius: 10px; box-shadow: none; height: 100%; transition: transform .2s ease, border-color .2s ease; }
+.project-card:hover { transform: translateY(-4px); border-color: var(--board); }
+.project-card__tag { background: var(--board); color: #fff; }
+.project-card--soon { border-style: dashed; background: transparent; }
+.project-card--soon:hover { transform: none; border-color: var(--line); }
+
+/* 9. Contact + footer */
+.contact-list a { font-weight: 600; color: var(--board); }
+.site-footer { background: var(--ink); color: #c9d6d1; padding: 2rem 1.5rem; text-align: center; }
+
+/* 10. Responsive */
+@media (min-width: 769px) {
+  .hero-board__avatar { width: 16rem; height: 16rem; font-size: 6.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .project-card { transition: none; }
+}
