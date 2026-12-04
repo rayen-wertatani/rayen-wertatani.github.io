@@ -1,0 +1,110 @@
+/* ==========================================================
+   Menu - Dar Chems (restaurant fictif)
+   Chargé APRES Bulma et style.css.
+   Les couleurs (--ink, --board, --led, --line...) et les polices
+   (--font-title, --font-text) viennent de style.css (:root).
+   Les classes .site-nav, .hero-board, .block-section, .btn-led
+   et .site-footer sont aussi réutilisées depuis style.css.
+   ========================================================== */
+
+/* 1. Variables propres à cette page */
+:root {
+  --radius: 10px;
+  --photo-height: 11rem;
+}
+
+/* 2. Carte de plat */
+.dish-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: none;
+  transition: border-color .2s ease;
+}
+.dish-card:hover { border-color: var(--board); }
+.dish-card .card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.dish-card .button { align-self: flex-start; }
+
+/* 2a. Photo (ou bloc de couleur à la place de la photo) */
+.dish-card__media { height: var(--photo-height); }
+.dish-card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.dish-card__placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-family: var(--font-title);
+  font-size: 4rem;
+  font-weight: 800;
+  color: #fff;
+}
+.dish-card__placeholder--entree  { background: var(--board); }
+.dish-card__placeholder--plat    { background: var(--board-dark); }
+.dish-card__placeholder--dessert { background: var(--avatar-pink); }
+.dish-card__placeholder--boisson { background: var(--led); color: var(--ink); }
+
+/* 2b. Nom et prix */
+.dish-card__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.dish-card__name { font-size: 1.2rem; font-weight: 700; }
+.dish-card__price { font-weight: 800; color: var(--board); white-space: nowrap; }
+
+/* 3. Fenêtre de détails (modal) */
+.dish-modal .modal-card-head { background: var(--board-dark); }
+.dish-modal .modal-card-title {
+  font-family: var(--font-title);
+  font-weight: 800;
+  color: #fff;
+}
+.dish-modal__price {
+  margin-bottom: .75rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--board);
+}
+.dish-modal__list { padding-left: 1.25rem; list-style: disc; }
+.dish-modal .modal-card-foot { justify-content: flex-end; }
+
+/* 4. Horaires et contact */
+.info-card {
+  height: 100%;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #fff;
+}
+.info-card__title { font-size: 1.2rem; font-weight: 700; margin-bottom: 1rem; }
+.hours-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: .4rem 0;
+  border-bottom: 1px dashed var(--line);
+}
+.hours-list li:last-child { border-bottom: 0; }
+.info-card a { font-weight: 600; color: var(--board); }
+
+/* 5. Pied de page : lien de retour */
+.site-footer a { color: var(--led); font-weight: 600; }
+
+/* 6. Accessibilité : réduire les animations */
+@media (prefers-reduced-motion: reduce) {
+  .dish-card { transition: none; }
+}

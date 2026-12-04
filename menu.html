@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="fr" class="theme-light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dar Chems | Menu</title>
+  <meta name="description" content="Menu de Dar Chems, restaurant fictif de cuisine tunisienne : entrées, plats, desserts et boissons.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar is-fixed-top site-nav" aria-label="Navigation principale">
+    <div class="navbar-brand">
+      <a class="navbar-item site-nav__brand" href="menu.html">Dar Chems</a>
+      <a role="button" class="navbar-burger" aria-label="Ouvrir le menu" aria-expanded="false" data-target="mainMenu">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </a>
+    </div>
+    <div id="mainMenu" class="navbar-menu">
+      <div class="navbar-end">
+        <a class="navbar-item" href="index.html">Accueil</a>
+        <a class="navbar-item" href="#entrees">Entrées</a>
+        <a class="navbar-item" href="#plats">Plats</a>
+        <a class="navbar-item" href="#desserts">Desserts</a>
+        <a class="navbar-item" href="#boissons">Boissons</a>
+        <a class="navbar-item" href="#infos">Infos</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero hero-board is-medium">
+    <div class="hero-body">
+      <div class="container">
+        <h1 class="title hero-board__title">Dar Chems</h1>
+        <p class="hero-board__role mb-5">Cuisine tunisienne faite maison, du brik croustillant au makroudh au miel. Prix en dinars tunisiens (DT).</p>
+        <div class="buttons">
+          <a class="button btn-led" href="#entrees">Voir le menu</a>
+          <a class="button btn-outline-light" href="#infos">Horaires et contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Entrées -->
+    <section id="entrees" class="block-section">
+      <div class="container">
+        <h2 class="block-section__title">Entrées</h2>
+        <div class="columns is-multiline">
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card dish-card">
+              <figure class="dish-card__media">
+                <!-- Pour une vraie photo : remplacer le <div> par <img src="images/brik.jpg" alt="Brik à l'œuf"> -->
+                <div class="dish-card__placeholder dish-card__placeholder--entree" role="img" aria-label="Photo à ajouter : brik à l'œuf">B</div>
+              </figure>
+              <div class="card-content">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Brik à l'œuf</h3>
+                  <p class="dish-card__price">6 DT</p>
+                </div>
+                <button class="button btn-led is-small js-open-dish" type="button"
+                  data-name="Brik à l'œuf" data-price="6 DT"
+                  data-description="Feuille de brick croustillante garnie d'un œuf coulant, de thon, de persil et de câpres."
+                  data-ingredients="Feuille de brick, Œuf, Thon, Persil, Câpres, Citron">Détails</button>
+              </div>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card dish-card">
+              <figure class="dish-card__media">
+                <div class="dish-card__placeholder dish-card__placeholder--entree" role="img" aria-label="Photo à ajouter : salade méchouia">S</div>
+              </figure>
+              <div class="card-content">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Salade méchouia</h3>
+                  <p class="dish-card__price">7 DT</p>
+                </div>
+                <button class="button btn-led is-small js-open-dish" type="button"
+                  data-name="Salade méchouia" data-price="7 DT"
+                  data-description="Salade de poivrons et de tomates grillés, assaisonnée à l'huile d'olive et au piment."
+                  data-ingredients="Poivrons, Tomates, Ail, Piment, Huile d'olive, Thon">Détails</button>
+              </div>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card dish-card">
+              <figure class="dish-card__media">
+                <div class="dish-card__placeholder dish-card__placeholder--entree" role="img" aria-label="Photo à ajouter : fricassé">F</div>
+              </figure>
+              <div class="card-content">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Fricassé</h3>
+                  <p class="dish-card__price">4 DT</p>
+                </div>
+                <button class="button btn-led is-small js-open-dish" type="button"
+                  data-name="Fricassé" data-price="4 DT"
+                  data-description="Petit beignet salé et moelleux, farci au thon, aux olives et à l'œuf dur."
+                  data-ingredients="Pâte à beignet, Thon, Olives, Œuf dur, Pommes de terre, Harissa">Détails</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plats -->
+    <section id="plats" class="block-section block-section--alt">
+      <div class="container">
+        <h2 class="block-section__title">Plats</h2>
+        <div class="columns is-multiline">
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card dish-card">
+              <figure class="dish-card__media">
+                <div class="dish-card__placeholder dish-card__placeholder--plat" role="img" aria-label="Photo à ajouter : couscous à l'agneau">C</div>
+              </figure>
+              <div class="card-content">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Couscous à l'agneau</h3>
+                  <p class="dish-card__price">22 DT</p>
+                </div>
+                <button class="button btn-led is-small js-open-dish" type="button"
+                  data-name="Couscous à l'agneau" data-price="22 DT"
+                  data-description="Semoule fine servie avec une viande d'agneau tendre, des légumes et des pois chiches dans un bouillon épicé."
+                  data-ingredients="Semoule, Agneau, Carottes, Courgettes, Pois chiches, Harissa">Détails</button>
+              </div>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card dish-card">
+              <figure class="dish-card__media">
+                <div class="dish-card__placeholder dish-card__placeholder--plat" role="img" aria-label="Photo à ajouter : poisson grillé">P</div>
+              </figure>
+              <div class="card-content">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Poisson grillé</h3>
+                  <p class="dish-card__price">24 DT</p>
+                </div>
+                <button class="button btn-led is-small js-open-dish" type="button"
+                  data-name="Poisson grillé" data-price="24 DT"
+                  data-description="Poisson du jour grillé au citron et à l'ail, servi avec du riz et des légumes de saison."
+                  data-ingredients="Poisson du jour, Citron, Ail, Huile d'olive, Riz, Légumes de saison">Détails</button>
+              </div>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card dish-card">
+              <figure class="dish-card__media">
+                <div class="dish-card__placeholder dish-card__placeholder--plat" role="img" aria-label="Photo à ajouter : ojja merguez">O</div>
+              </figure>
+              <div class="card-content">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Ojja merguez</h3>
+                  <p class="dish-card__price">16 DT</p>
+                </div>
+                <button class="button btn-led is-small js-open-dish" type="button"
+                  data-name="Ojja merguez" data-price="16 DT"
+                  data-description="Œufs pochés dans une sauce tomate relevée, avec des merguez grillées."
+                  data-ingredients="Œufs, Merguez, Tomates, Poivrons, Ail, Harissa">Détails</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desserts -->
+    <section id="desserts" class="block-section">
+      <div class="container">
+        <h2 class="block-section__title">Desserts</h2>
+        <div class="columns is-multiline">
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card dish-card">
+              <figure class="dish-card__media">
+                <div class="dish-card__placeholder dish-card__placeholder--dessert" role="img" aria-label="Photo à ajouter : makroudh">M</div>
+              </figure>
+              <div class="card-content">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Makroudh</h3>
+                  <p class="dish-card__price">5 DT</p>
+                </div>
+                <button class="button btn-led is-small js-open-dish" type="button"
+                  data-name="Makroudh" data-price="5 DT"
+                  data-description="Gâteau de semoule fourré à la pâte de dattes, frit puis trempé dans le miel."
+                  data-ingredients="Semoule, Pâte de dattes, Huile d'olive, Miel, Cannelle">Détails</button>
+              </div>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card dish-card">
+              <figure class="dish-card__media">
+                <div class="dish-card__placeholder dish-card__placeholder--dessert" role="img" aria-label="Photo à ajouter : bambalouni">B</div>
+              </figure>
+              <div class="card-content">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Bambalouni</h3>
+                  <p class="dish-card__price">3 DT</p>
+                </div>
+                <button class="button btn-led is-small js-open-dish" type="button"
+                  data-name="Bambalouni" data-price="3 DT"
+                  data-description="Beignet moelleux frit à la minute, saupoudré de sucre."
+                  data-ingredients="Farine, Levure, Eau, Sucre, Huile">Détails</button>
+              </div>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card dish-card">
+              <figure class="dish-card__media">
+                <div class="dish-card__placeholder dish-card__placeholder--dessert" role="img" aria-label="Photo à ajouter : assidat zgougou">A</div>
+              </figure>
+              <div class="card-content">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Assidat zgougou</h3>
+                  <p class="dish-card__price">6 DT</p>
+                </div>
+                <button class="button btn-led is-small js-open-dish" type="button"
+                  data-name="Assidat zgougou" data-price="6 DT"
+                  data-description="Crème onctueuse aux graines de pin d'Alep, garnie de fruits secs."
+                  data-ingredients="Graines de pin d'Alep, Sucre, Amandes, Noisettes, Pistaches">Détails</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boissons -->
+    <section id="boissons" class="block-section block-section--alt">
+      <div class="container">
+        <h2 class="block-section__title">Boissons</h2>
+        <div class="columns is-multiline">
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card dish-card">
+              <figure class="dish-card__media">
+                <div class="dish-card__placeholder dish-card__placeholder--boisson" role="img" aria-label="Photo à ajouter : thé à la menthe aux pignons">T</div>
+              </figure>
+              <div class="card-content">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Thé à la menthe aux pignons</h3>
+                  <p class="dish-card__price">4 DT</p>
+                </div>
+                <button class="button btn-led is-small js-open-dish" type="button"
+                  data-name="Thé à la menthe aux pignons" data-price="4 DT"
+                  data-description="Thé vert frais à la menthe, servi avec des pignons de pin au fond du verre."
+                  data-ingredients="Thé vert, Menthe fraîche, Sucre, Pignons de pin">Détails</button>
+              </div>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card dish-card">
+              <figure class="dish-card__media">
+                <div class="dish-card__placeholder dish-card__placeholder--boisson" role="img" aria-label="Photo à ajouter : citronnade à la fleur d'oranger">C</div>
+              </figure>
+              <div class="card-content">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Citronnade à la fleur d'oranger</h3>
+                  <p class="dish-card__price">5 DT</p>
+                </div>
+                <button class="button btn-led is-small js-open-dish" type="button"
+                  data-name="Citronnade à la fleur d'oranger" data-price="5 DT"
+                  data-description="Citron pressé, glacé et parfumé à la fleur d'oranger."
+                  data-ingredients="Citrons, Eau, Sucre, Eau de fleur d'oranger, Menthe">Détails</button>
+              </div>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card dish-card">
+              <figure class="dish-card__media">
+                <div class="dish-card__placeholder dish-card__placeholder--boisson" role="img" aria-label="Photo à ajouter : café turc">C</div>
+              </figure>
+              <div class="card-content">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Café turc</h3>
+                  <p class="dish-card__price">3 DT</p>
+                </div>
+                <button class="button btn-led is-small js-open-dish" type="button"
+                  data-name="Café turc" data-price="3 DT"
+                  data-description="Café moulu très fin, préparé dans une cezve et parfumé à la cardamome."
+                  data-ingredients="Café moulu, Eau, Sucre, Cardamome">Détails</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horaires et contact -->
+    <section id="infos" class="block-section">
+      <div class="container">
+        <h2 class="block-section__title">Horaires et contact</h2>
+        <div class="columns">
+          <div class="column is-6">
+            <div class="info-card">
+              <h3 class="info-card__title">Horaires</h3>
+              <ul class="hours-list">
+                <li><span>Lundi - Jeudi</span><span>11h30 - 22h00</span></li>
+                <li><span>Vendredi - Samedi</span><span>11h30 - 23h30</span></li>
+                <li><span>Dimanche</span><span>Fermé</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="column is-6">
+            <div class="info-card">
+              <h3 class="info-card__title">Contact</h3>
+              <p class="mb-2">Avenue Habib Bourguiba, Nabeul (adresse fictive)</p>
+              <p class="mb-2">Téléphone : +216 00 000 000</p>
+              <p>Email : <a href="mailto:contact@dar-chems.example">contact@dar-chems.example</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Dar Chems, restaurant fictif. Page réalisée par Rayen Wertatani pour le mini-projet Intégration Web, FSEGN.</p>
+    <p><a href="index.html">Retour au portfolio</a></p>
+  </footer>
+
+  <!-- Fenêtre de détails (une seule, remplie par le JavaScript) -->
+  <div id="dishModal" class="modal dish-modal" role="dialog" aria-modal="true" aria-labelledby="dishModalTitle">
+    <div class="modal-background js-close-dish"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <h2 id="dishModalTitle" class="modal-card-title"></h2>
+        <button class="delete js-close-dish" type="button" aria-label="Fermer"></button>
+      </header>
+      <section class="modal-card-body">
+        <p id="dishModalPrice" class="dish-modal__price"></p>
+        <p id="dishModalDescription" class="mb-4"></p>
+        <h3 class="title is-6">Ingrédients</h3>
+        <ul id="dishModalIngredients" class="dish-modal__list"></ul>
+      </section>
+      <footer class="modal-card-foot">
+        <button class="button btn-led js-close-dish" type="button">Fermer</button>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    // Menu burger (mobile)
+    document.querySelectorAll('.navbar-burger').forEach(function (burger) {
+      burger.addEventListener('click', function () {
+        var menu = document.getElementById(burger.dataset.target);
+        var open = burger.classList.toggle('is-active');
+        menu.classList.toggle('is-active', open);
+        burger.setAttribute('aria-expanded', open);
+      });
+    });
+
+    // Fenêtre de détails d'un plat
+    var modal = document.getElementById('dishModal');
+    var lastButton = null;
+
+    function openDish(button) {
+      lastButton = button;
+      document.getElementById('dishModalTitle').textContent = button.dataset.name;
+      document.getElementById('dishModalPrice').textContent = button.dataset.price;
+      document.getElementById('dishModalDescription').textContent = button.dataset.description;
+
+      var list = document.getElementById('dishModalIngredients');
+      list.innerHTML = '';
+      button.dataset.ingredients.split(',').forEach(function (item) {
+        var li = document.createElement('li');
+        li.textContent = item.trim();
+        list.appendChild(li);
+      });
+
+      modal.classList.add('is-active');
+      document.documentElement.classList.add('is-clipped');
+      modal.querySelector('.delete').focus();
+    }
+
+    function closeDish() {
+      modal.classList.remove('is-active');
+      document.documentElement.classList.remove('is-clipped');
+      if (lastButton) { lastButton.focus(); }
+    }
+
+    document.querySelectorAll('.js-open-dish').forEach(function (button) {
+      button.addEventListener('click', function () { openDish(button); });
+    });
+    document.querySelectorAll('.js-close-dish').forEach(function (element) {
+      element.addEventListener('click', closeDish);
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && modal.classList.contains('is-active')) { closeDish(); }
+    });
+  </script>
+</body>
+</html>
